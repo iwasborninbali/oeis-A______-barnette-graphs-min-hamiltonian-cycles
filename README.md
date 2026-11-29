@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted; no A-number yet** (lab registry, 29 Nov 2026).
 
-- A______, minimum number of Hamiltonian cycles of a Barnette graph on n vertices: **candidate** (2026-11-13: repository built (core c4); prior art found: Gibbons (July 2026)). Certificate: partial.
+- A______, minimum number of Hamiltonian cycles of a Barnette graph on n vertices: **candidate** (2026-11-29: literature search (LITERATURE-SEARCH.md): known-missing. The whole table is in A. B. Gibbons's public repository (July 2026), with one more value (26 at 48 vertices); Chia and Ong's papers not). Certificate: partial.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
