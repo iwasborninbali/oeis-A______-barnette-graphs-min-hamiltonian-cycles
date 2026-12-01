@@ -1,7 +1,7 @@
 # OEIS candidate (no A-number yet): minimum Hamiltonian cycles in Barnette graphs
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted; no A-number yet** (lab registry, 30 Nov 2026).
+**OEIS status: not submitted; no A-number yet** (lab registry, 1 Dec 2026).
 
 - A______, minimum number of Hamiltonian cycles of a Barnette graph on n vertices: **candidate** (2026-11-29: literature search (LITERATURE-SEARCH.md): known-missing. The whole table is in A. B. Gibbons's public repository (July 2026), with one more value (26 at 48 vertices); Chia and Ong's papers not). Certificate: partial.
 
